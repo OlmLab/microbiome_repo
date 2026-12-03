@@ -1,0 +1,25 @@
+level,contrast,ni_def,reference,stratum,n_ni,n_ref,cohorts_ni,cohorts_ref,cohorts_distinct,estimable,n_tested,n_perm,Q,S_min,D_min,P_loco,n_candidates,n_vanish,n_blossum,n_stil,stil_min_prev,stil_max_score,note
+species,C1,ext,hdi,adult,846,30612,17,531,545,True,477.0,200.0,0.05,2.0,0.1,0.01,130.0,78.0,38.0,8.0,0.2,1.0,
+species,C1,ext,hdi,infant,99,7174,2,123,125,False,,,,,,,,,,,,,not estimable
+species,C2,ext,stated,adult,846,314,17,6,21,True,493.0,200.0,0.05,2.0,0.1,0.01,108.0,50.0,22.0,2.0,0.2,1.0,
+species,C2,ext,stated,infant,99,184,2,4,6,False,,,,,,,,,,,,,not estimable
+species,C3,strict,hdi,adult,509,30624,10,531,540,True,493.0,100.0,0.05,2.0,0.1,0.01,123.0,65.0,30.0,4.0,0.2,1.0,
+species,C3,strict,hdi,infant,34,7174,1,123,124,False,,,,,,,,,,,,,not estimable
+species,C4,broad,hdi,adult,999,30612,19,531,546,True,453.0,100.0,0.05,2.0,0.1,0.01,74.0,55.0,6.0,16.0,0.2,1.0,
+species,C4,broad,hdi,infant,327,7174,5,123,128,True,286.0,100.0,0.05,2.0,0.1,0.01,86.0,25.0,2.0,0.0,0.2,1.0,
+genus,C1,ext,hdi,adult,846,30612,17,531,545,True,463.0,200.0,0.05,2.0,0.1,0.01,185.0,119.0,48.0,15.0,0.2,1.0,
+genus,C1,ext,hdi,infant,99,7174,2,123,125,False,,,,,,,,,,,,,not estimable
+genus,C2,ext,stated,adult,846,314,17,6,21,True,474.0,200.0,0.05,2.0,0.1,0.01,161.0,55.0,18.0,4.0,0.2,1.0,
+genus,C2,ext,stated,infant,99,184,2,4,6,False,,,,,,,,,,,,,not estimable
+genus,C3,strict,hdi,adult,509,30624,10,531,540,True,505.0,100.0,0.05,2.0,0.1,0.01,183.0,108.0,42.0,7.0,0.2,1.0,
+genus,C3,strict,hdi,infant,34,7174,1,123,124,False,,,,,,,,,,,,,not estimable
+genus,C4,broad,hdi,adult,999,30612,19,531,546,True,441.0,100.0,0.05,2.0,0.1,0.01,120.0,91.0,17.0,27.0,0.2,1.0,
+genus,C4,broad,hdi,infant,327,7174,5,123,128,True,318.0,100.0,0.05,2.0,0.1,0.01,159.0,34.0,2.0,0.0,0.2,1.0,
+family,C1,ext,hdi,adult,846,30612,17,531,545,True,107.0,200.0,0.05,2.0,0.1,0.01,37.0,28.0,7.0,2.0,0.2,1.0,
+family,C1,ext,hdi,infant,99,7174,2,123,125,False,,,,,,,,,,,,,not estimable
+family,C2,ext,stated,adult,846,314,17,6,21,True,105.0,200.0,0.05,2.0,0.1,0.01,36.0,15.0,1.0,0.0,0.2,1.0,
+family,C2,ext,stated,infant,99,184,2,4,6,False,,,,,,,,,,,,,not estimable
+family,C3,strict,hdi,adult,509,30624,10,531,540,True,113.0,100.0,0.05,2.0,0.1,0.01,36.0,23.0,6.0,2.0,0.2,1.0,
+family,C3,strict,hdi,infant,34,7174,1,123,124,False,,,,,,,,,,,,,not estimable
+family,C4,broad,hdi,adult,999,30612,19,531,546,True,105.0,100.0,0.05,2.0,0.1,0.01,26.0,22.0,3.0,8.0,0.2,1.0,
+family,C4,broad,hdi,infant,327,7174,5,123,128,True,89.0,100.0,0.05,2.0,0.1,0.01,47.0,13.0,0.0,0.0,0.2,1.0,

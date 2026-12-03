@@ -1,0 +1,9 @@
+contrast,ni_def,reference,stratum,n_ni,n_ref,cohorts_ni,cohorts_ref,cohorts_distinct,n_conflict_dropped,estimable,n_ni_stated,cohorts_ni_stated,n_ni_external,cohorts_ni_external,n_ni_both,cohorts_ni_both
+C1,ext,hdi,adult,846,30612,17,531,545,0,True,422,10,337,8,87,3
+C1,ext,hdi,infant,99,7174,2,123,125,0,False,32,1,65,2,2,1
+C2,ext,stated,adult,846,314,17,6,21,0,True,422,10,337,8,87,3
+C2,ext,stated,infant,99,184,2,4,6,0,False,32,1,65,2,2,1
+C3,strict,hdi,adult,509,30624,10,531,540,0,True,422,10,0,0,87,3
+C3,strict,hdi,infant,34,7174,1,123,124,0,False,32,1,0,0,2,1
+C4,broad,hdi,adult,999,30612,19,531,546,0,True,583,16,134,4,282,7
+C4,broad,hdi,infant,327,7174,5,123,128,0,True,260,5,48,1,19,2

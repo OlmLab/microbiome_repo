@@ -1,0 +1,15 @@
+source,level,contrast,stratum,list,n_ours,n_carter_mapped,n_carter_tested_here,n_overlap,share_ours_in_carter
+model,species,C1,adult,VANISH,78,58,42,27,0.3462
+model,species,C1,adult,BloSSUM,38,63,57,22,0.5789
+model,species,C2,adult,VANISH,50,58,42,21,0.42
+model,species,C2,adult,BloSSUM,22,63,53,11,0.5
+model,species,C3,adult,VANISH,65,58,43,24,0.3692
+model,species,C3,adult,BloSSUM,30,63,57,18,0.6
+model,species,C4,adult,VANISH,55,58,40,24,0.4364
+model,species,C4,adult,BloSSUM,6,63,57,5,0.8333
+model,species,C4,infant,VANISH,25,58,27,2,0.08
+model,species,C4,infant,BloSSUM,2,63,31,0,0.0
+simple,species,hdi_band,adult,VANISH,24,58,58,14,0.5833
+simple,species,hdi_band,adult,BloSSUM,6,63,63,5,0.8333
+simple,species,hdi_band,infant,VANISH,19,58,58,3,0.1579
+simple,species,hdi_band,infant,BloSSUM,0,63,63,0,

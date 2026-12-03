@@ -1,0 +1,7 @@
+level,contrast,stratum,setting,Q,S_min,D_min,P_loco,n_candidates,n_vanish,n_blossum,n_vanish_in_carter,share_vanish_in_carter,n_carter_vanish_recovered,n_carter_vanish_mapped,n_blossum_in_carter,share_blossum_in_carter,n_carter_blossum_recovered,n_carter_blossum_mapped
+species,C1,adult,default,0.05,2.0,0.1,0.01,130,78,38,27,0.3462,27,58,22,0.5789,22,63
+species,C1,adult,S_min=1.585,0.05,1.585,0.1,0.01,147,84,55,28,0.3333,28,58,28,0.5091,28,63
+species,C1,adult,S_min=1.0,0.05,1.0,0.1,0.01,165,92,63,28,0.3043,28,58,29,0.4603,29,63
+species,C1,adult,D_min=0.05,0.05,2.0,0.05,0.01,227,130,70,35,0.2692,35,58,31,0.4429,31,63
+species,C1,adult,P_loco=0.05,0.05,2.0,0.1,0.05,130,78,38,27,0.3462,27,58,22,0.5789,22,63
+species,C1,adult,Q=0.10,0.1,2.0,0.1,0.01,130,78,38,27,0.3462,27,58,22,0.5789,22,63

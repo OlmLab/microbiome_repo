@@ -1,0 +1,2068 @@
+{
+ "cohort": {
+  "cohorts": [
+   {
+    "n_cohorts": 695,
+    "n_cohorts_both_bands": 4,
+    "n_subjects": 91948,
+    "n_subjects_both_bands": 888,
+    "stratum": "adult"
+   },
+   {
+    "n_cohorts": 199,
+    "n_cohorts_both_bands": 2,
+    "n_subjects": 20642,
+    "n_subjects_both_bands": 321,
+    "stratum": "infant"
+   }
+  ],
+  "csv": "robustness_cohort.csv",
+  "csv_bytes": 72608,
+  "n_rows": 355,
+  "n_taxa": 355,
+  "pooled_mismatches": 0,
+  "subject_counts": {
+   "adult": {
+    "ind": 88963,
+    "nonind": 2985,
+    "trans": 16715
+   },
+   "infant": {
+    "ind": 17430,
+    "nonind": 3212,
+    "trans": 1729
+   }
+  },
+  "summary": [
+   {
+    "level": "family",
+    "med_share_ind_carriers_top_cohort": 0.21955,
+    "med_share_nonind_carriers_top_cohort": 0.19235,
+    "n_cmh_computable": 2,
+    "n_cmh_p_lt_05": 0,
+    "n_fails_without_top_cohort": 2,
+    "n_holds_without_top_cohort": 0,
+    "n_opposite_direction": 1,
+    "n_same_direction": 1,
+    "n_taxa": 2,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "family",
+    "med_share_ind_carriers_top_cohort": 0.15385,
+    "med_share_nonind_carriers_top_cohort": 0.32045,
+    "n_cmh_computable": 40,
+    "n_cmh_p_lt_05": 33,
+    "n_fails_without_top_cohort": 4,
+    "n_holds_without_top_cohort": 36,
+    "n_opposite_direction": 15,
+    "n_same_direction": 22,
+    "n_taxa": 40,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "family",
+    "med_share_ind_carriers_top_cohort": 0.2872,
+    "med_share_nonind_carriers_top_cohort": 0.4097,
+    "n_cmh_computable": 7,
+    "n_cmh_p_lt_05": 6,
+    "n_fails_without_top_cohort": 5,
+    "n_holds_without_top_cohort": 2,
+    "n_opposite_direction": 2,
+    "n_same_direction": 5,
+    "n_taxa": 7,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "family",
+    "med_share_ind_carriers_top_cohort": 0.1267,
+    "med_share_nonind_carriers_top_cohort": 0.1608,
+    "n_cmh_computable": 21,
+    "n_cmh_p_lt_05": 9,
+    "n_fails_without_top_cohort": 2,
+    "n_holds_without_top_cohort": 19,
+    "n_opposite_direction": 7,
+    "n_same_direction": 14,
+    "n_taxa": 21,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "family",
+    "med_share_ind_carriers_top_cohort": 0.1301,
+    "med_share_nonind_carriers_top_cohort": 0.1798,
+    "n_cmh_computable": 3,
+    "n_cmh_p_lt_05": 2,
+    "n_fails_without_top_cohort": 1,
+    "n_holds_without_top_cohort": 2,
+    "n_opposite_direction": 1,
+    "n_same_direction": 2,
+    "n_taxa": 3,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "genus",
+    "med_share_ind_carriers_top_cohort": 0.1793,
+    "med_share_nonind_carriers_top_cohort": 0.2338,
+    "n_cmh_computable": 11,
+    "n_cmh_p_lt_05": 3,
+    "n_fails_without_top_cohort": 7,
+    "n_holds_without_top_cohort": 4,
+    "n_opposite_direction": 3,
+    "n_same_direction": 7,
+    "n_taxa": 11,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "genus",
+    "med_share_ind_carriers_top_cohort": 0.1742,
+    "med_share_nonind_carriers_top_cohort": 0.3591,
+    "n_cmh_computable": 95,
+    "n_cmh_p_lt_05": 75,
+    "n_fails_without_top_cohort": 5,
+    "n_holds_without_top_cohort": 90,
+    "n_opposite_direction": 36,
+    "n_same_direction": 59,
+    "n_taxa": 95,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "genus",
+    "med_share_ind_carriers_top_cohort": 0.22194999999999998,
+    "med_share_nonind_carriers_top_cohort": 0.48924999999999996,
+    "n_cmh_computable": 36,
+    "n_cmh_p_lt_05": 34,
+    "n_fails_without_top_cohort": 30,
+    "n_holds_without_top_cohort": 6,
+    "n_opposite_direction": 2,
+    "n_same_direction": 22,
+    "n_taxa": 36,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "genus",
+    "med_share_ind_carriers_top_cohort": 0.1213,
+    "med_share_nonind_carriers_top_cohort": 0.1637,
+    "n_cmh_computable": 27,
+    "n_cmh_p_lt_05": 15,
+    "n_fails_without_top_cohort": 2,
+    "n_holds_without_top_cohort": 25,
+    "n_opposite_direction": 6,
+    "n_same_direction": 21,
+    "n_taxa": 27,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "genus",
+    "med_share_ind_carriers_top_cohort": 0.1451,
+    "med_share_nonind_carriers_top_cohort": 0.1891,
+    "n_cmh_computable": 9,
+    "n_cmh_p_lt_05": 8,
+    "n_fails_without_top_cohort": 1,
+    "n_holds_without_top_cohort": 8,
+    "n_opposite_direction": 0,
+    "n_same_direction": 8,
+    "n_taxa": 9,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "species",
+    "med_share_ind_carriers_top_cohort": 0.1664,
+    "med_share_nonind_carriers_top_cohort": 0.2827,
+    "n_cmh_computable": 6,
+    "n_cmh_p_lt_05": 4,
+    "n_fails_without_top_cohort": 0,
+    "n_holds_without_top_cohort": 6,
+    "n_opposite_direction": 0,
+    "n_same_direction": 6,
+    "n_taxa": 6,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "species",
+    "med_share_ind_carriers_top_cohort": 0.1775,
+    "med_share_nonind_carriers_top_cohort": 0.3141,
+    "n_cmh_computable": 43,
+    "n_cmh_p_lt_05": 25,
+    "n_fails_without_top_cohort": 8,
+    "n_holds_without_top_cohort": 35,
+    "n_opposite_direction": 24,
+    "n_same_direction": 19,
+    "n_taxa": 43,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "species",
+    "med_share_ind_carriers_top_cohort": 0.128,
+    "med_share_nonind_carriers_top_cohort": 0.3909,
+    "n_cmh_computable": 24,
+    "n_cmh_p_lt_05": 22,
+    "n_fails_without_top_cohort": 11,
+    "n_holds_without_top_cohort": 13,
+    "n_opposite_direction": 0,
+    "n_same_direction": 23,
+    "n_taxa": 24,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "species",
+    "med_share_ind_carriers_top_cohort": 0.12614999999999998,
+    "med_share_nonind_carriers_top_cohort": 0.17825000000000002,
+    "n_cmh_computable": 12,
+    "n_cmh_p_lt_05": 7,
+    "n_fails_without_top_cohort": 1,
+    "n_holds_without_top_cohort": 11,
+    "n_opposite_direction": 2,
+    "n_same_direction": 10,
+    "n_taxa": 12,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "species",
+    "med_share_ind_carriers_top_cohort": 0.1466,
+    "med_share_nonind_carriers_top_cohort": 0.2133,
+    "n_cmh_computable": 19,
+    "n_cmh_p_lt_05": 17,
+    "n_fails_without_top_cohort": 10,
+    "n_holds_without_top_cohort": 9,
+    "n_opposite_direction": 0,
+    "n_same_direction": 10,
+    "n_taxa": 19,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   }
+  ]
+ },
+ "csv_files": [
+  "robustness_lifestyle.csv",
+  "robustness_cohort.csv",
+  "robustness_depth.csv"
+ ],
+ "depth": {
+  "band_depth": [
+   {
+    "band": "ind",
+    "median_root_coverage": 1267.7,
+    "n": 88963,
+    "stratum": "adult"
+   },
+   {
+    "band": "nonind",
+    "median_root_coverage": 1523.2,
+    "n": 2985,
+    "stratum": "adult"
+   },
+   {
+    "band": "ind",
+    "median_root_coverage": 869.6,
+    "n": 17430,
+    "stratum": "infant"
+   },
+   {
+    "band": "nonind",
+    "median_root_coverage": 1325.7,
+    "n": 3212,
+    "stratum": "infant"
+   }
+  ],
+  "by_quintile": [
+   {
+    "depth_quintile": 1,
+    "level": "family",
+    "mean_prev_ind": 0.05691,
+    "mean_prev_nonind": 0.00605,
+    "n_above_ceiling": 0,
+    "n_below_floor": 2,
+    "n_hold": 0,
+    "n_taxa": 2,
+    "n_thresholds_met": 0,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "family",
+    "mean_prev_ind": 0.12424,
+    "mean_prev_nonind": 0.0137,
+    "n_above_ceiling": 0,
+    "n_below_floor": 2,
+    "n_hold": 0,
+    "n_taxa": 2,
+    "n_thresholds_met": 0,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "family",
+    "mean_prev_ind": 0.18602,
+    "mean_prev_nonind": 0.01414,
+    "n_above_ceiling": 0,
+    "n_below_floor": 1,
+    "n_hold": 1,
+    "n_taxa": 2,
+    "n_thresholds_met": 1,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "family",
+    "mean_prev_ind": 0.28589,
+    "mean_prev_nonind": 0.02378,
+    "n_above_ceiling": 0,
+    "n_below_floor": 0,
+    "n_hold": 2,
+    "n_taxa": 2,
+    "n_thresholds_met": 2,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "family",
+    "mean_prev_ind": 0.39486,
+    "mean_prev_nonind": 0.05567,
+    "n_above_ceiling": 2,
+    "n_below_floor": 0,
+    "n_hold": 0,
+    "n_taxa": 2,
+    "n_thresholds_met": 0,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "family",
+    "mean_prev_ind": 0.39599,
+    "mean_prev_nonind": 0.38135,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 25,
+    "n_taxa": 40,
+    "n_thresholds_met": 25,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "family",
+    "mean_prev_ind": 0.56559,
+    "mean_prev_nonind": 0.50051,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 31,
+    "n_taxa": 40,
+    "n_thresholds_met": 31,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "family",
+    "mean_prev_ind": 0.62356,
+    "mean_prev_nonind": 0.65354,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 36,
+    "n_taxa": 40,
+    "n_thresholds_met": 36,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "family",
+    "mean_prev_ind": 0.65783,
+    "mean_prev_nonind": 0.7065,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 39,
+    "n_taxa": 40,
+    "n_thresholds_met": 39,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "family",
+    "mean_prev_ind": 0.70214,
+    "mean_prev_nonind": 0.71856,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 40,
+    "n_taxa": 40,
+    "n_thresholds_met": 40,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "family",
+    "mean_prev_ind": 0.01115,
+    "mean_prev_nonind": 0.11541,
+    "n_above_ceiling": 0,
+    "n_below_floor": 6,
+    "n_hold": 1,
+    "n_taxa": 7,
+    "n_thresholds_met": 1,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "family",
+    "mean_prev_ind": 0.01807,
+    "mean_prev_nonind": 0.19569,
+    "n_above_ceiling": 0,
+    "n_below_floor": 5,
+    "n_hold": 2,
+    "n_taxa": 7,
+    "n_thresholds_met": 2,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "family",
+    "mean_prev_ind": 0.02677,
+    "mean_prev_nonind": 0.28666,
+    "n_above_ceiling": 1,
+    "n_below_floor": 1,
+    "n_hold": 5,
+    "n_taxa": 7,
+    "n_thresholds_met": 5,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "family",
+    "mean_prev_ind": 0.03045,
+    "mean_prev_nonind": 0.37043,
+    "n_above_ceiling": 1,
+    "n_below_floor": 0,
+    "n_hold": 6,
+    "n_taxa": 7,
+    "n_thresholds_met": 6,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "family",
+    "mean_prev_ind": 0.04612,
+    "mean_prev_nonind": 0.3567,
+    "n_above_ceiling": 3,
+    "n_below_floor": 0,
+    "n_hold": 4,
+    "n_taxa": 7,
+    "n_thresholds_met": 4,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "family",
+    "mean_prev_ind": 0.39497,
+    "mean_prev_nonind": 0.31552,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 9,
+    "n_taxa": 21,
+    "n_thresholds_met": 9,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "family",
+    "mean_prev_ind": 0.42117,
+    "mean_prev_nonind": 0.443,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 17,
+    "n_taxa": 21,
+    "n_thresholds_met": 17,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "family",
+    "mean_prev_ind": 0.46352,
+    "mean_prev_nonind": 0.50876,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 19,
+    "n_taxa": 21,
+    "n_thresholds_met": 19,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "family",
+    "mean_prev_ind": 0.54515,
+    "mean_prev_nonind": 0.55702,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 21,
+    "n_taxa": 21,
+    "n_thresholds_met": 21,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "family",
+    "mean_prev_ind": 0.57975,
+    "mean_prev_nonind": 0.74595,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 19,
+    "n_taxa": 21,
+    "n_thresholds_met": 19,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "family",
+    "mean_prev_ind": 0.01268,
+    "mean_prev_nonind": 0.126,
+    "n_above_ceiling": 0,
+    "n_below_floor": 3,
+    "n_hold": 0,
+    "n_taxa": 3,
+    "n_thresholds_met": 0,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "family",
+    "mean_prev_ind": 0.01729,
+    "mean_prev_nonind": 0.16082,
+    "n_above_ceiling": 0,
+    "n_below_floor": 2,
+    "n_hold": 1,
+    "n_taxa": 3,
+    "n_thresholds_met": 1,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "family",
+    "mean_prev_ind": 0.02762,
+    "mean_prev_nonind": 0.22934,
+    "n_above_ceiling": 0,
+    "n_below_floor": 1,
+    "n_hold": 2,
+    "n_taxa": 3,
+    "n_thresholds_met": 2,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "family",
+    "mean_prev_ind": 0.04943,
+    "mean_prev_nonind": 0.32208,
+    "n_above_ceiling": 1,
+    "n_below_floor": 1,
+    "n_hold": 2,
+    "n_taxa": 3,
+    "n_thresholds_met": 2,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "family",
+    "mean_prev_ind": 0.09023,
+    "mean_prev_nonind": 0.58102,
+    "n_above_ceiling": 3,
+    "n_below_floor": 0,
+    "n_hold": 0,
+    "n_taxa": 3,
+    "n_thresholds_met": 0,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "genus",
+    "mean_prev_ind": 0.09243,
+    "mean_prev_nonind": 0.00811,
+    "n_above_ceiling": 0,
+    "n_below_floor": 11,
+    "n_hold": 0,
+    "n_taxa": 11,
+    "n_thresholds_met": 0,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "genus",
+    "mean_prev_ind": 0.17288,
+    "mean_prev_nonind": 0.01619,
+    "n_above_ceiling": 0,
+    "n_below_floor": 7,
+    "n_hold": 4,
+    "n_taxa": 11,
+    "n_thresholds_met": 4,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "genus",
+    "mean_prev_ind": 0.23033,
+    "mean_prev_nonind": 0.01316,
+    "n_above_ceiling": 0,
+    "n_below_floor": 4,
+    "n_hold": 7,
+    "n_taxa": 11,
+    "n_thresholds_met": 7,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "genus",
+    "mean_prev_ind": 0.31146,
+    "mean_prev_nonind": 0.02056,
+    "n_above_ceiling": 1,
+    "n_below_floor": 0,
+    "n_hold": 10,
+    "n_taxa": 11,
+    "n_thresholds_met": 10,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "genus",
+    "mean_prev_ind": 0.39434,
+    "mean_prev_nonind": 0.04892,
+    "n_above_ceiling": 5,
+    "n_below_floor": 0,
+    "n_hold": 6,
+    "n_taxa": 11,
+    "n_thresholds_met": 6,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "genus",
+    "mean_prev_ind": 0.31033,
+    "mean_prev_nonind": 0.2819,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 40,
+    "n_taxa": 95,
+    "n_thresholds_met": 40,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "genus",
+    "mean_prev_ind": 0.50587,
+    "mean_prev_nonind": 0.40606,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 63,
+    "n_taxa": 95,
+    "n_thresholds_met": 63,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "genus",
+    "mean_prev_ind": 0.56762,
+    "mean_prev_nonind": 0.60335,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 87,
+    "n_taxa": 95,
+    "n_thresholds_met": 87,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "genus",
+    "mean_prev_ind": 0.59885,
+    "mean_prev_nonind": 0.64998,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 91,
+    "n_taxa": 95,
+    "n_thresholds_met": 91,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "genus",
+    "mean_prev_ind": 0.63979,
+    "mean_prev_nonind": 0.62787,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 95,
+    "n_taxa": 95,
+    "n_thresholds_met": 95,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "genus",
+    "mean_prev_ind": 0.00733,
+    "mean_prev_nonind": 0.06942,
+    "n_above_ceiling": 0,
+    "n_below_floor": 35,
+    "n_hold": 1,
+    "n_taxa": 36,
+    "n_thresholds_met": 1,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "genus",
+    "mean_prev_ind": 0.01461,
+    "mean_prev_nonind": 0.1426,
+    "n_above_ceiling": 0,
+    "n_below_floor": 31,
+    "n_hold": 5,
+    "n_taxa": 36,
+    "n_thresholds_met": 5,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "genus",
+    "mean_prev_ind": 0.02155,
+    "mean_prev_nonind": 0.28508,
+    "n_above_ceiling": 0,
+    "n_below_floor": 4,
+    "n_hold": 32,
+    "n_taxa": 36,
+    "n_thresholds_met": 32,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "genus",
+    "mean_prev_ind": 0.02514,
+    "mean_prev_nonind": 0.37641,
+    "n_above_ceiling": 4,
+    "n_below_floor": 0,
+    "n_hold": 32,
+    "n_taxa": 36,
+    "n_thresholds_met": 32,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "genus",
+    "mean_prev_ind": 0.03611,
+    "mean_prev_nonind": 0.32199,
+    "n_above_ceiling": 13,
+    "n_below_floor": 1,
+    "n_hold": 22,
+    "n_taxa": 36,
+    "n_thresholds_met": 22,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "genus",
+    "mean_prev_ind": 0.33745,
+    "mean_prev_nonind": 0.24111,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 10,
+    "n_taxa": 27,
+    "n_thresholds_met": 10,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "genus",
+    "mean_prev_ind": 0.35324,
+    "mean_prev_nonind": 0.36365,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 18,
+    "n_taxa": 27,
+    "n_thresholds_met": 18,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "genus",
+    "mean_prev_ind": 0.39518,
+    "mean_prev_nonind": 0.4296,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 23,
+    "n_taxa": 27,
+    "n_thresholds_met": 23,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "genus",
+    "mean_prev_ind": 0.47372,
+    "mean_prev_nonind": 0.47768,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 25,
+    "n_taxa": 27,
+    "n_thresholds_met": 25,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "genus",
+    "mean_prev_ind": 0.49687,
+    "mean_prev_nonind": 0.6833,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 23,
+    "n_taxa": 27,
+    "n_thresholds_met": 23,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "genus",
+    "mean_prev_ind": 0.01246,
+    "mean_prev_nonind": 0.11711,
+    "n_above_ceiling": 0,
+    "n_below_floor": 8,
+    "n_hold": 1,
+    "n_taxa": 9,
+    "n_thresholds_met": 1,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "genus",
+    "mean_prev_ind": 0.01626,
+    "mean_prev_nonind": 0.21123,
+    "n_above_ceiling": 0,
+    "n_below_floor": 4,
+    "n_hold": 5,
+    "n_taxa": 9,
+    "n_thresholds_met": 5,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "genus",
+    "mean_prev_ind": 0.02426,
+    "mean_prev_nonind": 0.23301,
+    "n_above_ceiling": 1,
+    "n_below_floor": 4,
+    "n_hold": 4,
+    "n_taxa": 9,
+    "n_thresholds_met": 4,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "genus",
+    "mean_prev_ind": 0.02727,
+    "mean_prev_nonind": 0.29769,
+    "n_above_ceiling": 1,
+    "n_below_floor": 1,
+    "n_hold": 7,
+    "n_taxa": 9,
+    "n_thresholds_met": 7,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "genus",
+    "mean_prev_ind": 0.0311,
+    "mean_prev_nonind": 0.58833,
+    "n_above_ceiling": 1,
+    "n_below_floor": 0,
+    "n_hold": 8,
+    "n_taxa": 9,
+    "n_thresholds_met": 8,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "species",
+    "mean_prev_ind": 0.20255,
+    "mean_prev_nonind": 0.03908,
+    "n_above_ceiling": 1,
+    "n_below_floor": 5,
+    "n_hold": 1,
+    "n_taxa": 6,
+    "n_thresholds_met": 1,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "species",
+    "mean_prev_ind": 0.30959,
+    "mean_prev_nonind": 0.04623,
+    "n_above_ceiling": 3,
+    "n_below_floor": 0,
+    "n_hold": 3,
+    "n_taxa": 6,
+    "n_thresholds_met": 3,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "species",
+    "mean_prev_ind": 0.32514,
+    "mean_prev_nonind": 0.02773,
+    "n_above_ceiling": 0,
+    "n_below_floor": 0,
+    "n_hold": 6,
+    "n_taxa": 6,
+    "n_thresholds_met": 6,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "species",
+    "mean_prev_ind": 0.33879,
+    "mean_prev_nonind": 0.02502,
+    "n_above_ceiling": 0,
+    "n_below_floor": 0,
+    "n_hold": 6,
+    "n_taxa": 6,
+    "n_thresholds_met": 6,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "species",
+    "mean_prev_ind": 0.33724,
+    "mean_prev_nonind": 0.04433,
+    "n_above_ceiling": 2,
+    "n_below_floor": 0,
+    "n_hold": 4,
+    "n_taxa": 6,
+    "n_thresholds_met": 4,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "species",
+    "mean_prev_ind": 0.2652,
+    "mean_prev_nonind": 0.23551,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 22,
+    "n_taxa": 43,
+    "n_thresholds_met": 22,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "species",
+    "mean_prev_ind": 0.42101,
+    "mean_prev_nonind": 0.29603,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 28,
+    "n_taxa": 43,
+    "n_thresholds_met": 28,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "species",
+    "mean_prev_ind": 0.45326,
+    "mean_prev_nonind": 0.38796,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 40,
+    "n_taxa": 43,
+    "n_thresholds_met": 40,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "species",
+    "mean_prev_ind": 0.45875,
+    "mean_prev_nonind": 0.39633,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 41,
+    "n_taxa": 43,
+    "n_thresholds_met": 41,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "species",
+    "mean_prev_ind": 0.47856,
+    "mean_prev_nonind": 0.37439,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 33,
+    "n_taxa": 43,
+    "n_thresholds_met": 33,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "species",
+    "mean_prev_ind": 0.0141,
+    "mean_prev_nonind": 0.12891,
+    "n_above_ceiling": 0,
+    "n_below_floor": 22,
+    "n_hold": 2,
+    "n_taxa": 24,
+    "n_thresholds_met": 2,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "species",
+    "mean_prev_ind": 0.01758,
+    "mean_prev_nonind": 0.22403,
+    "n_above_ceiling": 0,
+    "n_below_floor": 11,
+    "n_hold": 13,
+    "n_taxa": 24,
+    "n_thresholds_met": 13,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "species",
+    "mean_prev_ind": 0.02101,
+    "mean_prev_nonind": 0.30747,
+    "n_above_ceiling": 1,
+    "n_below_floor": 0,
+    "n_hold": 23,
+    "n_taxa": 24,
+    "n_thresholds_met": 23,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "species",
+    "mean_prev_ind": 0.02614,
+    "mean_prev_nonind": 0.31206,
+    "n_above_ceiling": 2,
+    "n_below_floor": 0,
+    "n_hold": 22,
+    "n_taxa": 24,
+    "n_thresholds_met": 22,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "species",
+    "mean_prev_ind": 0.03485,
+    "mean_prev_nonind": 0.27543,
+    "n_above_ceiling": 5,
+    "n_below_floor": 5,
+    "n_hold": 15,
+    "n_taxa": 24,
+    "n_thresholds_met": 15,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "species",
+    "mean_prev_ind": 0.31627,
+    "mean_prev_nonind": 0.2385,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 5,
+    "n_taxa": 12,
+    "n_thresholds_met": 5,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "species",
+    "mean_prev_ind": 0.31851,
+    "mean_prev_nonind": 0.3311,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 9,
+    "n_taxa": 12,
+    "n_thresholds_met": 9,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "species",
+    "mean_prev_ind": 0.34239,
+    "mean_prev_nonind": 0.40083,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 10,
+    "n_taxa": 12,
+    "n_thresholds_met": 10,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "species",
+    "mean_prev_ind": 0.39086,
+    "mean_prev_nonind": 0.41623,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 11,
+    "n_taxa": 12,
+    "n_thresholds_met": 11,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "species",
+    "mean_prev_ind": 0.39942,
+    "mean_prev_nonind": 0.56595,
+    "n_above_ceiling": null,
+    "n_below_floor": null,
+    "n_hold": 12,
+    "n_taxa": 12,
+    "n_thresholds_met": 12,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "depth_quintile": 1,
+    "level": "species",
+    "mean_prev_ind": 0.00988,
+    "mean_prev_nonind": 0.09221,
+    "n_above_ceiling": 0,
+    "n_below_floor": 18,
+    "n_hold": 1,
+    "n_taxa": 19,
+    "n_thresholds_met": 1,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 2,
+    "level": "species",
+    "mean_prev_ind": 0.01016,
+    "mean_prev_nonind": 0.14411,
+    "n_above_ceiling": 0,
+    "n_below_floor": 17,
+    "n_hold": 2,
+    "n_taxa": 19,
+    "n_thresholds_met": 2,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 3,
+    "level": "species",
+    "mean_prev_ind": 0.01404,
+    "mean_prev_nonind": 0.17388,
+    "n_above_ceiling": 1,
+    "n_below_floor": 14,
+    "n_hold": 4,
+    "n_taxa": 19,
+    "n_thresholds_met": 4,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 4,
+    "level": "species",
+    "mean_prev_ind": 0.01456,
+    "mean_prev_nonind": 0.22297,
+    "n_above_ceiling": 1,
+    "n_below_floor": 8,
+    "n_hold": 11,
+    "n_taxa": 19,
+    "n_thresholds_met": 11,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "depth_quintile": 5,
+    "level": "species",
+    "mean_prev_ind": 0.02145,
+    "mean_prev_nonind": 0.47071,
+    "n_above_ceiling": 3,
+    "n_below_floor": 0,
+    "n_hold": 16,
+    "n_taxa": 19,
+    "n_thresholds_met": 16,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   }
+  ],
+  "csv": "robustness_depth.csv",
+  "csv_bytes": 243202,
+  "k": 5,
+  "n_rows": 1775,
+  "quintiles": [
+   {
+    "band": "ind",
+    "depth_quintile": 1,
+    "max_root_coverage": 701.8,
+    "median_root_coverage": 421.0,
+    "min_root_coverage": 2.0,
+    "n": 17729,
+    "stratum": "adult"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 1,
+    "max_root_coverage": 701.5,
+    "median_root_coverage": 368.4,
+    "min_root_coverage": 7.6,
+    "n": 661,
+    "stratum": "adult"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 2,
+    "max_root_coverage": 1078.5,
+    "median_root_coverage": 898.5,
+    "min_root_coverage": 701.8,
+    "n": 18098,
+    "stratum": "adult"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 2,
+    "max_root_coverage": 1077.5,
+    "median_root_coverage": 879.7,
+    "min_root_coverage": 702.6,
+    "n": 292,
+    "stratum": "adult"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 3,
+    "max_root_coverage": 1544.9,
+    "median_root_coverage": 1273.8,
+    "min_root_coverage": 1078.5,
+    "n": 17788,
+    "stratum": "adult"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 3,
+    "max_root_coverage": 1545.0,
+    "median_root_coverage": 1402.9,
+    "min_root_coverage": 1083.2,
+    "n": 601,
+    "stratum": "adult"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 4,
+    "max_root_coverage": 2425.8,
+    "median_root_coverage": 1960.7,
+    "min_root_coverage": 1545.0,
+    "n": 17444,
+    "stratum": "adult"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 4,
+    "max_root_coverage": 2423.5,
+    "median_root_coverage": 1767.2,
+    "min_root_coverage": 1545.0,
+    "n": 946,
+    "stratum": "adult"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 5,
+    "max_root_coverage": 135126.0,
+    "median_root_coverage": 3280.3,
+    "min_root_coverage": 2425.8,
+    "n": 17904,
+    "stratum": "adult"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 5,
+    "max_root_coverage": 57394.2,
+    "median_root_coverage": 3626.5,
+    "min_root_coverage": 2428.3,
+    "n": 485,
+    "stratum": "adult"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 1,
+    "max_root_coverage": 406.1,
+    "median_root_coverage": 261.1,
+    "min_root_coverage": 2.6,
+    "n": 3629,
+    "stratum": "infant"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 1,
+    "max_root_coverage": 406.1,
+    "median_root_coverage": 247.0,
+    "min_root_coverage": 2.3,
+    "n": 500,
+    "stratum": "infant"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 2,
+    "max_root_coverage": 717.5,
+    "median_root_coverage": 562.3,
+    "min_root_coverage": 406.2,
+    "n": 3643,
+    "stratum": "infant"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 2,
+    "max_root_coverage": 717.1,
+    "median_root_coverage": 573.7,
+    "min_root_coverage": 407.3,
+    "n": 485,
+    "stratum": "infant"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 3,
+    "max_root_coverage": 1205.9,
+    "median_root_coverage": 915.6,
+    "min_root_coverage": 717.7,
+    "n": 3645,
+    "stratum": "infant"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 3,
+    "max_root_coverage": 1205.1,
+    "median_root_coverage": 950.2,
+    "min_root_coverage": 718.8,
+    "n": 484,
+    "stratum": "infant"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 4,
+    "max_root_coverage": 2229.5,
+    "median_root_coverage": 1568.1,
+    "min_root_coverage": 1206.5,
+    "n": 3358,
+    "stratum": "infant"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 4,
+    "max_root_coverage": 2218.1,
+    "median_root_coverage": 1575.2,
+    "min_root_coverage": 1206.5,
+    "n": 770,
+    "stratum": "infant"
+   },
+   {
+    "band": "ind",
+    "depth_quintile": 5,
+    "max_root_coverage": 67657.9,
+    "median_root_coverage": 3659.5,
+    "min_root_coverage": 2229.6,
+    "n": 3155,
+    "stratum": "infant"
+   },
+   {
+    "band": "nonind",
+    "depth_quintile": 5,
+    "max_root_coverage": 38600.6,
+    "median_root_coverage": 4604.0,
+    "min_root_coverage": 2230.0,
+    "n": 973,
+    "stratum": "infant"
+   }
+  ],
+  "summary": [
+   {
+    "level": "family",
+    "med_quintiles_hold": 1.5,
+    "med_quintiles_thresholds": 1.5,
+    "n_hold_all": 0,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 2,
+    "n_thresholds_all": 0,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "family",
+    "med_quintiles_hold": 5.0,
+    "med_quintiles_thresholds": 5.0,
+    "n_hold_all": 24,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 40,
+    "n_thresholds_all": 24,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "family",
+    "med_quintiles_hold": 3.0,
+    "med_quintiles_thresholds": 3.0,
+    "n_hold_all": 0,
+    "n_hold_none": 1,
+    "n_quintiles": 5,
+    "n_taxa": 7,
+    "n_thresholds_all": 0,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "family",
+    "med_quintiles_hold": 4.0,
+    "med_quintiles_thresholds": 4.0,
+    "n_hold_all": 8,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 21,
+    "n_thresholds_all": 8,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "family",
+    "med_quintiles_hold": 2.0,
+    "med_quintiles_thresholds": 2.0,
+    "n_hold_all": 0,
+    "n_hold_none": 1,
+    "n_quintiles": 5,
+    "n_taxa": 3,
+    "n_thresholds_all": 0,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "genus",
+    "med_quintiles_hold": 2.0,
+    "med_quintiles_thresholds": 2.0,
+    "n_hold_all": 0,
+    "n_hold_none": 1,
+    "n_quintiles": 5,
+    "n_taxa": 11,
+    "n_thresholds_all": 0,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "genus",
+    "med_quintiles_hold": 4.0,
+    "med_quintiles_thresholds": 4.0,
+    "n_hold_all": 38,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 95,
+    "n_thresholds_all": 38,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "genus",
+    "med_quintiles_hold": 3.0,
+    "med_quintiles_thresholds": 3.0,
+    "n_hold_all": 0,
+    "n_hold_none": 1,
+    "n_quintiles": 5,
+    "n_taxa": 36,
+    "n_thresholds_all": 0,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "genus",
+    "med_quintiles_hold": 4.0,
+    "med_quintiles_thresholds": 4.0,
+    "n_hold_all": 9,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 27,
+    "n_thresholds_all": 9,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "genus",
+    "med_quintiles_hold": 3.0,
+    "med_quintiles_thresholds": 3.0,
+    "n_hold_all": 1,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 9,
+    "n_thresholds_all": 1,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "species",
+    "med_quintiles_hold": 3.5,
+    "med_quintiles_thresholds": 3.5,
+    "n_hold_all": 0,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 6,
+    "n_thresholds_all": 0,
+    "stratum": "adult",
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "species",
+    "med_quintiles_hold": 4.0,
+    "med_quintiles_thresholds": 4.0,
+    "n_hold_all": 16,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 43,
+    "n_thresholds_all": 16,
+    "stratum": "adult",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "species",
+    "med_quintiles_hold": 3.0,
+    "med_quintiles_thresholds": 3.0,
+    "n_hold_all": 1,
+    "n_hold_none": 1,
+    "n_quintiles": 5,
+    "n_taxa": 24,
+    "n_thresholds_all": 1,
+    "stratum": "adult",
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "species",
+    "med_quintiles_hold": 4.0,
+    "med_quintiles_thresholds": 4.0,
+    "n_hold_all": 5,
+    "n_hold_none": 0,
+    "n_quintiles": 5,
+    "n_taxa": 12,
+    "n_thresholds_all": 5,
+    "stratum": "infant",
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "species",
+    "med_quintiles_hold": 2.0,
+    "med_quintiles_thresholds": 2.0,
+    "n_hold_all": 0,
+    "n_hold_none": 2,
+    "n_quintiles": 5,
+    "n_taxa": 19,
+    "n_thresholds_all": 0,
+    "stratum": "infant",
+    "taxon_class": "VANISH"
+   }
+  ],
+  "thresholds": {
+   "prev_hi": 0.2,
+   "prev_lo": 0.05,
+   "q": 0.05
+  }
+ },
+ "exploratory": true,
+ "generated": "2026-11-26T08:08:48",
+ "lifestyle": {
+  "contrast": "C1",
+  "csv": "robustness_lifestyle.csv",
+  "csv_bytes": 375885,
+  "min_stratum_size": 10,
+  "n_cohorts": 17,
+  "n_countries": 14,
+  "n_ni": 846,
+  "n_rows": 2401,
+  "strata": [
+   {
+    "classes": {
+     "family/BloSSUM": {
+      "n_hold": 6,
+      "n_taxa": 7
+     },
+     "family/StIL": {
+      "n_hold": 2,
+      "n_taxa": 2
+     },
+     "family/VANISH": {
+      "n_hold": 6,
+      "n_taxa": 28
+     },
+     "genus/BloSSUM": {
+      "n_hold": 41,
+      "n_taxa": 48
+     },
+     "genus/StIL": {
+      "n_hold": 13,
+      "n_taxa": 15
+     },
+     "genus/VANISH": {
+      "n_hold": 25,
+      "n_taxa": 119
+     },
+     "species/BloSSUM": {
+      "n_hold": 30,
+      "n_taxa": 38
+     },
+     "species/StIL": {
+      "n_hold": 8,
+      "n_taxa": 8
+     },
+     "species/VANISH": {
+      "n_hold": 24,
+      "n_taxa": 78
+     }
+    },
+    "judged": true,
+    "lifestyle": "indigenous community",
+    "n_cohorts": 4,
+    "n_countries": 3,
+    "n_external": 0,
+    "n_samples": 289,
+    "n_stated": 289
+   },
+   {
+    "classes": {
+     "family/BloSSUM": {
+      "n_hold": 7,
+      "n_taxa": 7
+     },
+     "family/StIL": {
+      "n_hold": 2,
+      "n_taxa": 2
+     },
+     "family/VANISH": {
+      "n_hold": 19,
+      "n_taxa": 28
+     },
+     "genus/BloSSUM": {
+      "n_hold": 48,
+      "n_taxa": 48
+     },
+     "genus/StIL": {
+      "n_hold": 13,
+      "n_taxa": 15
+     },
+     "genus/VANISH": {
+      "n_hold": 83,
+      "n_taxa": 119
+     },
+     "species/BloSSUM": {
+      "n_hold": 38,
+      "n_taxa": 38
+     },
+     "species/StIL": {
+      "n_hold": 7,
+      "n_taxa": 8
+     },
+     "species/VANISH": {
+      "n_hold": 51,
+      "n_taxa": 78
+     }
+    },
+    "judged": true,
+    "lifestyle": "rural non-industrialized",
+    "n_cohorts": 4,
+    "n_countries": 4,
+    "n_external": 203,
+    "n_samples": 203,
+    "n_stated": 0
+   },
+   {
+    "classes": {
+     "family/BloSSUM": {
+      "n_hold": 6,
+      "n_taxa": 7
+     },
+     "family/StIL": {
+      "n_hold": 2,
+      "n_taxa": 2
+     },
+     "family/VANISH": {
+      "n_hold": 28,
+      "n_taxa": 28
+     },
+     "genus/BloSSUM": {
+      "n_hold": 47,
+      "n_taxa": 48
+     },
+     "genus/StIL": {
+      "n_hold": 14,
+      "n_taxa": 15
+     },
+     "genus/VANISH": {
+      "n_hold": 117,
+      "n_taxa": 119
+     },
+     "species/BloSSUM": {
+      "n_hold": 38,
+      "n_taxa": 38
+     },
+     "species/StIL": {
+      "n_hold": 5,
+      "n_taxa": 8
+     },
+     "species/VANISH": {
+      "n_hold": 65,
+      "n_taxa": 78
+     }
+    },
+    "judged": true,
+    "lifestyle": "hunter-gatherer",
+    "n_cohorts": 4,
+    "n_countries": 2,
+    "n_external": 69,
+    "n_samples": 124,
+    "n_stated": 55
+   },
+   {
+    "classes": {
+     "family/BloSSUM": {
+      "n_hold": 3,
+      "n_taxa": 7
+     },
+     "family/StIL": {
+      "n_hold": 2,
+      "n_taxa": 2
+     },
+     "family/VANISH": {
+      "n_hold": 15,
+      "n_taxa": 28
+     },
+     "genus/BloSSUM": {
+      "n_hold": 31,
+      "n_taxa": 48
+     },
+     "genus/StIL": {
+      "n_hold": 13,
+      "n_taxa": 15
+     },
+     "genus/VANISH": {
+      "n_hold": 72,
+      "n_taxa": 119
+     },
+     "species/BloSSUM": {
+      "n_hold": 31,
+      "n_taxa": 38
+     },
+     "species/StIL": {
+      "n_hold": 8,
+      "n_taxa": 8
+     },
+     "species/VANISH": {
+      "n_hold": 48,
+      "n_taxa": 78
+     }
+    },
+    "judged": true,
+    "lifestyle": "no value recorded (external label only)",
+    "n_cohorts": 3,
+    "n_countries": 3,
+    "n_external": 120,
+    "n_samples": 120,
+    "n_stated": 0
+   },
+   {
+    "classes": {
+     "family/BloSSUM": {
+      "n_hold": 7,
+      "n_taxa": 7
+     },
+     "family/StIL": {
+      "n_hold": 2,
+      "n_taxa": 2
+     },
+     "family/VANISH": {
+      "n_hold": 25,
+      "n_taxa": 28
+     },
+     "genus/BloSSUM": {
+      "n_hold": 44,
+      "n_taxa": 48
+     },
+     "genus/StIL": {
+      "n_hold": 14,
+      "n_taxa": 15
+     },
+     "genus/VANISH": {
+      "n_hold": 112,
+      "n_taxa": 119
+     },
+     "species/BloSSUM": {
+      "n_hold": 38,
+      "n_taxa": 38
+     },
+     "species/StIL": {
+      "n_hold": 8,
+      "n_taxa": 8
+     },
+     "species/VANISH": {
+      "n_hold": 67,
+      "n_taxa": 78
+     }
+    },
+    "judged": true,
+    "lifestyle": "traditional agriculturalist",
+    "n_cohorts": 2,
+    "n_countries": 2,
+    "n_external": 18,
+    "n_samples": 82,
+    "n_stated": 64
+   },
+   {
+    "classes": {
+     "family/BloSSUM": {
+      "n_hold": 6,
+      "n_taxa": 7
+     },
+     "family/StIL": {
+      "n_hold": 2,
+      "n_taxa": 2
+     },
+     "family/VANISH": {
+      "n_hold": 26,
+      "n_taxa": 28
+     },
+     "genus/BloSSUM": {
+      "n_hold": 45,
+      "n_taxa": 48
+     },
+     "genus/StIL": {
+      "n_hold": 15,
+      "n_taxa": 15
+     },
+     "genus/VANISH": {
+      "n_hold": 90,
+      "n_taxa": 119
+     },
+     "species/BloSSUM": {
+      "n_hold": 38,
+      "n_taxa": 38
+     },
+     "species/StIL": {
+      "n_hold": 7,
+      "n_taxa": 8
+     },
+     "species/VANISH": {
+      "n_hold": 59,
+      "n_taxa": 78
+     }
+    },
+    "judged": true,
+    "lifestyle": "other lifestyle",
+    "n_cohorts": 1,
+    "n_countries": 1,
+    "n_external": 14,
+    "n_samples": 14,
+    "n_stated": 0
+   },
+   {
+    "classes": {
+     "family/BloSSUM": {
+      "n_hold": 5,
+      "n_taxa": 7
+     },
+     "family/StIL": {
+      "n_hold": 2,
+      "n_taxa": 2
+     },
+     "family/VANISH": {
+      "n_hold": 6,
+      "n_taxa": 28
+     },
+     "genus/BloSSUM": {
+      "n_hold": 36,
+      "n_taxa": 48
+     },
+     "genus/StIL": {
+      "n_hold": 11,
+      "n_taxa": 15
+     },
+     "genus/VANISH": {
+      "n_hold": 33,
+      "n_taxa": 119
+     },
+     "species/BloSSUM": {
+      "n_hold": 20,
+      "n_taxa": 38
+     },
+     "species/StIL": {
+      "n_hold": 7,
+      "n_taxa": 8
+     },
+     "species/VANISH": {
+      "n_hold": 27,
+      "n_taxa": 78
+     }
+    },
+    "judged": true,
+    "lifestyle": "pastoralist",
+    "n_cohorts": 1,
+    "n_countries": 1,
+    "n_external": 0,
+    "n_samples": 14,
+    "n_stated": 14
+   }
+  ],
+  "stratum": "adult",
+  "summary": [
+   {
+    "level": "family",
+    "med_strata_hold": 4.5,
+    "n_hold_all": 4,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 28,
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "family",
+    "med_strata_hold": 6.0,
+    "n_hold_all": 3,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 7,
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "family",
+    "med_strata_hold": 7.0,
+    "n_hold_all": 2,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 2,
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "genus",
+    "med_strata_hold": 4.0,
+    "n_hold_all": 18,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 119,
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "genus",
+    "med_strata_hold": 6.0,
+    "n_hold_all": 22,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 48,
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "genus",
+    "med_strata_hold": 6.0,
+    "n_hold_all": 7,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 15,
+    "taxon_class": "StIL"
+   },
+   {
+    "level": "species",
+    "med_strata_hold": 4.0,
+    "n_hold_all": 10,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 78,
+    "taxon_class": "VANISH"
+   },
+   {
+    "level": "species",
+    "med_strata_hold": 6.0,
+    "n_hold_all": 13,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 38,
+    "taxon_class": "BloSSUM"
+   },
+   {
+    "level": "species",
+    "med_strata_hold": 6.0,
+    "n_hold_all": 3,
+    "n_hold_none": 0,
+    "n_strata_judged": 7,
+    "n_taxa": 8,
+    "taxon_class": "StIL"
+   }
+  ]
+ },
+ "package_version": "1.34.0",
+ "release_id": "R2026.41",
+ "scope": {
+  "contrast": "C1",
+  "level": "species",
+  "stratum": "adult"
+ },
+ "stage": "checks",
+ "vanish_out": "primary"
+}

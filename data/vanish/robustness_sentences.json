@@ -1,0 +1,147 @@
+{
+ "generated": "2026-11-26T08:08:46",
+ "package_version": "1.34.0",
+ "release_id": "R2026.41",
+ "s1": {
+  "cohorts_ni": 17,
+  "cohorts_ref": 531,
+  "max_samples_ref": 2726,
+  "med_cohorts_ref": 214.5,
+  "med_samples_ni": 56.0,
+  "med_samples_ref": 568.0,
+  "min_samples_ni": 4,
+  "min_samples_ref": 3,
+  "n_blossum": 38,
+  "n_blossum_absent_from_ni": 0,
+  "n_ni": 846,
+  "n_ref": 30612,
+  "n_vanish": 78,
+  "n_vanish_absent_from_ref": 0,
+  "n_vanish_detected_in_ref": 78,
+  "variant": "none_absent"
+ },
+ "s2": {
+  "cohorts_total": 545,
+  "permutations": 200
+ },
+ "s3": {
+  "c3_cohorts_ni": 10,
+  "c3_estimable": true,
+  "c3_n_ni": 509,
+  "cohorts_ni": 17,
+  "cohorts_ni_external": 8,
+  "cohorts_ni_stated": 10,
+  "countries_ni": 14,
+  "lifestyles": [
+   {
+    "cohorts": 4,
+    "label": "indigenous community",
+    "n": 289
+   },
+   {
+    "cohorts": 4,
+    "label": "rural non-industrialized",
+    "n": 203
+   },
+   {
+    "cohorts": 4,
+    "label": "hunter-gatherer",
+    "n": 124
+   },
+   {
+    "cohorts": 3,
+    "label": "no value recorded (external label only)",
+    "n": 120
+   },
+   {
+    "cohorts": 2,
+    "label": "traditional agriculturalist",
+    "n": 82
+   },
+   {
+    "cohorts": 1,
+    "label": "other lifestyle",
+    "n": 14
+   },
+   {
+    "cohorts": 1,
+    "label": "pastoralist",
+    "n": 14
+   }
+  ],
+  "n_lifestyle_values": 7,
+  "n_ni": 846,
+  "n_ni_external_only": 337,
+  "n_ni_stated": 422
+ },
+ "s4": {
+  "floors": [
+   {
+    "level": "species",
+    "min_relabund": 0.0010000000474974513,
+    "min_relabund_pct": 0.10000000474974513
+   },
+   {
+    "level": "genus",
+    "min_relabund": 7.999999979801942e-06,
+    "min_relabund_pct": 0.0007999999979801942
+   },
+   {
+    "level": "family",
+    "min_relabund": 9.999999747378752e-06,
+    "min_relabund_pct": 0.0009999999747378752
+   }
+  ],
+  "rule": "relabund > 0",
+  "threshold_sweep_done": false
+ },
+ "s5": {
+  "cohorts_ref": 531,
+  "n_condition": 14623,
+  "n_condition_values": 28,
+  "n_healthy": 8844,
+  "n_matched": 30612,
+  "n_no_value": 7145,
+  "n_ref": 30612,
+  "pct_condition": 47.8,
+  "pct_healthy": 28.9,
+  "top_conditions": [
+   {
+    "condition": "other cancer",
+    "n": 2061
+   },
+   {
+    "condition": "other infection",
+    "n": 1731
+   },
+   {
+    "condition": "other disease",
+    "n": 1601
+   },
+   {
+    "condition": "neurological psychiatric",
+    "n": 1434
+   },
+   {
+    "condition": "transplant or immunocompromised",
+    "n": 986
+   }
+  ],
+  "variant": "measured"
+ },
+ "s6": {
+  "n_species_profiled": 24324,
+  "n_species_tested_model": 477,
+  "n_species_tested_simple": 12617,
+  "sandpiper_version": "2.0.1",
+  "taxonomy_db": "GTDB",
+  "taxonomy_version": "R232"
+ },
+ "scope": {
+  "contrast": "C1",
+  "level": "species",
+  "stratum": "adult"
+ },
+ "stage": "sentences",
+ "vanish_out": "primary"
+}
